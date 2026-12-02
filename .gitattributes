@@ -1,0 +1,2 @@
+# Preserve the exact bytes of the notebook uploaded for clean Colab acceptance.
+deliverables/submission/Project1A_Colab.ipynb -text

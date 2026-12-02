@@ -1,9 +1,10 @@
 {
-  "created_date_taipei": "2026-12-02",
+  "created_date_taipei": "2026-12-03",
+  "hash_basis": "Git索引中實際發布的位元組；GitHub原始檔與下載ZIP可核對。Windows工作目錄可能另作換行轉換。正式1B的原封存位元組由Notebook內嵌資料與原manifest另行校驗。",
   "files": {
     "Project1A_Colab.ipynb": {
-      "bytes": 128162,
-      "sha256": "6f4ffbab898a46028fa6326212606dc7b076c533a25c7c0a722a3de3e9f35c83"
+      "bytes": 131066,
+      "sha256": "4be5800697bcbdac96672dd37864e2e746104044bca7ea7ab0dcaa6dbcae74e0"
     },
     "Project1A_Colab_簡單互動應用.ipynb": {
       "bytes": 191640,
@@ -25,6 +26,14 @@
       "bytes": 853,
       "sha256": "5b2029c460dac7b728ddb1d977bcfaf6dfdcec17d3d70513d6233e4b8483e482"
     },
+    "support/D18-1233.bib": {
+      "bytes": 837,
+      "sha256": "6945d9e175e6e618315c46db360fe2dfc49ce9f124e883c7e6d0bf59633bd663"
+    },
+    "support/N18-1074.bib": {
+      "bytes": 765,
+      "sha256": "908b5f05feca34f8e34b2746b0b4e7f072453eb7e689a30e28411a0e294dd7c8"
+    },
     "support/colab-1a-final.jpg": {
       "bytes": 98395,
       "sha256": "70d6e242ce36e4b97d4fed5f68dd8d94a20ce2ad1513e5661bdda2a863eb69de"
@@ -33,37 +42,33 @@
       "bytes": 72784,
       "sha256": "ca10830373298bc0786d46c720dcc6859b6368b19c18637483d89933955634a3"
     },
+    "support/colab-construction-first-run-20261203.json": {
+      "bytes": 2104,
+      "sha256": "b3ed5fb6eca7a4a84cae0f71aea5e81815307cdef0cc7d148ee95c776fbcfdaa"
+    },
+    "support/colab-construction-validation-20261203.json": {
+      "bytes": 2628,
+      "sha256": "ffe8febf464ea4043b32295ee61f283e457f1223062fa4a22402df9c74e6ca1b"
+    },
     "support/colab-validation.json": {
       "bytes": 3465,
       "sha256": "c9832ad35e6be4f69fdf1db7ff0f13de74739c736eb4c1c18102bedb5920f472"
     },
+    "support/construction-validation-20261202.json": {
+      "bytes": 973,
+      "sha256": "185476e15c5770ca4d620ac4a5a135cd0e8f78bebb446e4943cd8d4bd4639406"
+    },
     "support/construction-validation.json": {
       "bytes": 995,
-      "sha256": "19e1372e7f6ce36057f5c41006090c8a2a7065e0a4efa9afd50994aa1cde5061"
-    },
-    "support/D18-1233.bib": {
-      "bytes": 837,
-      "sha256": "6945d9e175e6e618315c46db360fe2dfc49ce9f124e883c7e6d0bf59633bd663"
+      "sha256": "d81702ad557f64be0866caeb49087515abb16b692d315222bf9b302e15bb7d21"
     },
     "support/link-audit.json": {
       "bytes": 12865,
       "sha256": "e0216082ce1da4b0e2864d8e0c1ab4c647b71d5dfe281893bb5af4e5dc910617"
     },
-    "support/N18-1074.bib": {
-      "bytes": 765,
-      "sha256": "908b5f05feca34f8e34b2746b0b4e7f072453eb7e689a30e28411a0e294dd7c8"
-    },
     "support/notebook-form-routing.json": {
       "bytes": 886,
       "sha256": "0616c2c0fd389da8151c4acd9ee2a4b7e28c4f0b23ad7331430a25e05ebc45e1"
-    },
-    "support/sources.json": {
-      "bytes": 12485,
-      "sha256": "c0f23937235fdad35e6f98866f08aca947b9995f4edca989b2e78dc0b362391f"
-    },
-    "support/verification.json": {
-      "bytes": 1279,
-      "sha256": "5685e6419c50da47da4802ae4164ff901452f010b9557427fde9d11bad61b163"
     },
     "support/pilot-excluded/answers.jsonl": {
       "bytes": 114776,
@@ -77,9 +82,65 @@
       "bytes": 9408,
       "sha256": "7511474d7c34669a917c86b35bf5c841a06818bc270b1b81a7b52825f0bc369d"
     },
+    "support/prototype/data/sources.json": {
+      "bytes": 12485,
+      "sha256": "c0f23937235fdad35e6f98866f08aca947b9995f4edca989b2e78dc0b362391f"
+    },
+    "support/prototype/laborwiki/__init__.py": {
+      "bytes": 65,
+      "sha256": "14773a2e8338878e1788ac187bfe88a7d5fb5acaddc1c1409c951b0b10f22c7f"
+    },
+    "support/prototype/laborwiki/benchmark.py": {
+      "bytes": 4727,
+      "sha256": "ffe30efa6af30d96f9d044e4022e24b0e04087a4f77457e6196a56102ad8be09"
+    },
+    "support/prototype/laborwiki/engine.py": {
+      "bytes": 4645,
+      "sha256": "61401471d5d3320c1fa685d7f059622b14f3ef871567e6db23d7f891d60de08b"
+    },
+    "support/prototype/laborwiki/evaluation.py": {
+      "bytes": 4146,
+      "sha256": "7455b33db377621d503eef3633a8a61687c272be44f1885bfe9b0bdeec602ee2"
+    },
+    "support/prototype/laborwiki/model.py": {
+      "bytes": 5107,
+      "sha256": "9f5b24ce4d494067ccf3801cf32265c0a56c070e7fb632711b5f90d27eace043"
+    },
+    "support/prototype/laborwiki/pipeline.py": {
+      "bytes": 20186,
+      "sha256": "efe524f07b410b85a33c6f10e6a62b8394432951006108f9df12353cd180564b"
+    },
     "support/prototype/server.py": {
       "bytes": 6252,
       "sha256": "e1845709237c960ba6e49f9c9282d442c15b8dc486eab4f3a5c576bff462109f"
+    },
+    "support/prototype/web/app.js": {
+      "bytes": 15164,
+      "sha256": "86bf7292a19be45777016bbe528ae2c0003311cc719b82a9c70f9bc94096448e"
+    },
+    "support/prototype/web/index.html": {
+      "bytes": 6345,
+      "sha256": "1ffcfdd9a8b13155f137e0187b8f0a3fa764f9a046b456959933789fd9c6219b"
+    },
+    "support/prototype/web/style.css": {
+      "bytes": 15149,
+      "sha256": "c65d42cd884568c6630e82bc2bc9fd1c4632bcb681b0da9ed19317184d324cf8"
+    },
+    "support/prototype/wiki/hours.md": {
+      "bytes": 4855,
+      "sha256": "f64b0ae4e270e8940b8644855f0e2e30b27ab46e66b59318b1770bdca0518619"
+    },
+    "support/prototype/wiki/index.md": {
+      "bytes": 132,
+      "sha256": "5a91e6d0370c71d00cc648c0c8774548800981bbb8487b678f9db357cc16ac3c"
+    },
+    "support/prototype/wiki/part_time.md": {
+      "bytes": 3839,
+      "sha256": "3421e5799f1a44c2c9d2bdd4594194daea6e5af2e51e32634aba1724bc1828a5"
+    },
+    "support/prototype/wiki/probation.md": {
+      "bytes": 3131,
+      "sha256": "1f7e210f4bc7b1d513a79cd384a89b4b547e01f801f1fab4299d593279350746"
     },
     "support/prototype/啟動8B.ps1": {
       "bytes": 97,
@@ -137,6 +198,14 @@
       "bytes": 5813,
       "sha256": "4ca4f8ea06551097e900ea8c64ae1d1ffeaa55f1453adc0b5efcffef25994aa4"
     },
+    "support/sources.json": {
+      "bytes": 12485,
+      "sha256": "c0f23937235fdad35e6f98866f08aca947b9995f4edca989b2e78dc0b362391f"
+    },
+    "support/verification.json": {
+      "bytes": 1279,
+      "sha256": "5685e6419c50da47da4802ae4164ff901452f010b9557427fde9d11bad61b163"
+    },
     "support/wiki/hours.md": {
       "bytes": 4855,
       "sha256": "f64b0ae4e270e8940b8644855f0e2e30b27ab46e66b59318b1770bdca0518619"
@@ -152,63 +221,7 @@
     "support/wiki/probation.md": {
       "bytes": 3131,
       "sha256": "1f7e210f4bc7b1d513a79cd384a89b4b547e01f801f1fab4299d593279350746"
-    },
-    "support/prototype/data/sources.json": {
-      "bytes": 12485,
-      "sha256": "c0f23937235fdad35e6f98866f08aca947b9995f4edca989b2e78dc0b362391f"
-    },
-    "support/prototype/laborwiki/benchmark.py": {
-      "bytes": 4727,
-      "sha256": "ffe30efa6af30d96f9d044e4022e24b0e04087a4f77457e6196a56102ad8be09"
-    },
-    "support/prototype/laborwiki/engine.py": {
-      "bytes": 4645,
-      "sha256": "61401471d5d3320c1fa685d7f059622b14f3ef871567e6db23d7f891d60de08b"
-    },
-    "support/prototype/laborwiki/evaluation.py": {
-      "bytes": 4146,
-      "sha256": "7455b33db377621d503eef3633a8a61687c272be44f1885bfe9b0bdeec602ee2"
-    },
-    "support/prototype/laborwiki/model.py": {
-      "bytes": 5107,
-      "sha256": "9f5b24ce4d494067ccf3801cf32265c0a56c070e7fb632711b5f90d27eace043"
-    },
-    "support/prototype/laborwiki/pipeline.py": {
-      "bytes": 20186,
-      "sha256": "efe524f07b410b85a33c6f10e6a62b8394432951006108f9df12353cd180564b"
-    },
-    "support/prototype/laborwiki/__init__.py": {
-      "bytes": 65,
-      "sha256": "14773a2e8338878e1788ac187bfe88a7d5fb5acaddc1c1409c951b0b10f22c7f"
-    },
-    "support/prototype/web/app.js": {
-      "bytes": 15164,
-      "sha256": "86bf7292a19be45777016bbe528ae2c0003311cc719b82a9c70f9bc94096448e"
-    },
-    "support/prototype/web/index.html": {
-      "bytes": 6345,
-      "sha256": "1ffcfdd9a8b13155f137e0187b8f0a3fa764f9a046b456959933789fd9c6219b"
-    },
-    "support/prototype/web/style.css": {
-      "bytes": 15149,
-      "sha256": "c65d42cd884568c6630e82bc2bc9fd1c4632bcb681b0da9ed19317184d324cf8"
-    },
-    "support/prototype/wiki/hours.md": {
-      "bytes": 4855,
-      "sha256": "f64b0ae4e270e8940b8644855f0e2e30b27ab46e66b59318b1770bdca0518619"
-    },
-    "support/prototype/wiki/index.md": {
-      "bytes": 132,
-      "sha256": "5a91e6d0370c71d00cc648c0c8774548800981bbb8487b678f9db357cc16ac3c"
-    },
-    "support/prototype/wiki/part_time.md": {
-      "bytes": 3839,
-      "sha256": "3421e5799f1a44c2c9d2bdd4594194daea6e5af2e51e32634aba1724bc1828a5"
-    },
-    "support/prototype/wiki/probation.md": {
-      "bytes": 3131,
-      "sha256": "1f7e210f4bc7b1d513a79cd384a89b4b547e01f801f1fab4299d593279350746"
     }
   },
-  "distribution": "公開版：報告由作者自行保留；此清單僅涵蓋公開submission內容。"
+  "distribution": "公開版不包含Word報告或繳交ZIP。"
 }

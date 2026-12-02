@@ -1,0 +1,103 @@
+{
+  "checked_date_taipei": "2026-12-03",
+  "attempt": 2,
+  "record_type": "Colab頁面實際輸出的人工轉錄與逐格核對；不是下載的原始模型JSON或已執行Notebook",
+  "notebook": "Project1A_Colab.ipynb",
+  "runtime_validation": {
+    "runtime": {
+      "runtime": "Colab",
+      "python": "3.13.18",
+      "platform": "Linux",
+      "cpu_count": 2,
+      "project_directory_preexisting": false,
+      "ollama_preinstalled": false
+    },
+    "model_enabled": true,
+    "source_count": 13,
+    "text_hashes_checked": 14,
+    "rebuilt_files_match": true,
+    "fresh_directory": true,
+    "expected_demo_verdict": "與來源不符",
+    "formal_1b_rerun": false,
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "model_name": "qwen3:8b",
+    "B": {
+      "verdicts": [
+        "與來源不符"
+      ],
+      "elapsed_seconds": 552.07
+    },
+    "C": {
+      "verdicts": [
+        "與來源不符"
+      ],
+      "elapsed_seconds": 800.36,
+      "decomposition_present": true,
+      "draft_present": true
+    },
+    "expected_verdict_observed": true,
+    "status": "completed_with_real_B_and_C_inference",
+    "total_build_seconds": 1454.09
+  },
+  "executed_code_cells": 22,
+  "cell_indices_zero_based": [
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    12,
+    14,
+    16,
+    17,
+    19,
+    20,
+    22,
+    24,
+    27,
+    29,
+    31,
+    33,
+    35,
+    37,
+    39
+  ],
+  "execution_counts_observed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "error_outputs_observed": 0,
+  "notebook_form_visible": true,
+  "web_files_built": true,
+  "web_service_started": false,
+  "archive_created": "/content/LaborWiki_SourceBuild.zip",
+  "raw_download_archived": false,
+  "download_limitation": "一般下載事件未回傳，data:格式匯出連結遭瀏覽器安全規則拒絕；本紀錄為頁面觀察，未聲稱保存原始下載檔。",
+  "first_attempt_record": "colab-construction-first-run-20261203.json",
+  "fix_verified": "%%writefile的來源內容與預期雜湊均明確保留結尾換行，修正版在另一個乾淨Colab從頭完成。",
+  "scope_limit": "一個虛構一般規則題的工程驗收。不能推論所有法律回答皆正確；不是重新執行正式1B的90次作答。",
+  "uploaded_notebook_sha256": "4be5800697bcbdac96672dd37864e2e746104044bca7ea7ab0dcaa6dbcae74e0",
+  "source_identity_basis": "本機此SHA-256的Notebook經Colab上傳介面載入；未下載回傳檔作逐位元組比對。"
+}

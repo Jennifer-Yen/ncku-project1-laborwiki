@@ -9,6 +9,9 @@ def md(text):cells.append({'cell_type':'markdown','id':uuid.uuid4().hex[:8],'met
 def code(text):cells.append({'cell_type':'code','id':uuid.uuid4().hex[:8],'metadata':{},'source':text.splitlines(keepends=True),'execution_count':None,'outputs':[]})
 def writefile(path):
     text=(ROOT/path).read_text(encoding='utf-8')
+    # IPython %%writefile ensures a final newline. Make it explicit so the
+    # visible cell, written file, and expected digest agree on Colab too.
+    if not text.endswith('\n'):text+='\n'
     code('%%writefile '+path+'\n'+text)
     return hashlib.sha256(text.encode('utf-8')).hexdigest()
 
@@ -33,10 +36,12 @@ RAG（Retrieval-Augmented Generation，檢索增強生成）指先檢索資料�
 `%%writefile` 是 Jupyter／Colab 寫入檔案的指令；下方每個檔案的完整內容均直接顯示。Colab 是 Google 雲端，不是作者原本的 Windows 電腦，請使用虛構情境。
 ''')
 code('''from pathlib import Path
-import os, sys, json, hashlib, subprocess, textwrap
+import os, sys, json, hashlib, subprocess, textwrap, time, platform, shutil
 
 IN_COLAB = 'google.colab' in sys.modules or Path('/content').exists()
 PROJECT_ROOT = (Path('/content') if IN_COLAB else Path.cwd()) / 'laborwiki_project1a_build'
+BUILD_STARTED_AT=time.monotonic()
+INITIAL_ENVIRONMENT={'runtime':'Colab' if IN_COLAB else 'local','python':platform.python_version(),'platform':platform.system(),'cpu_count':os.cpu_count(),'project_directory_preexisting':PROJECT_ROOT.exists(),'ollama_preinstalled':shutil.which('ollama') is not None}
 PROJECT_ROOT.mkdir(parents=True,exist_ok=True)
 for directory in ['data','wiki','laborwiki','scripts','web','outputs']:
     (PROJECT_ROOT/directory).mkdir(exist_ok=True)
@@ -49,6 +54,7 @@ PUBLIC_WEB_URL = ''  # 確認並完成正式部署後再填真實網址，不預
 DOWNLOAD_SOURCE_ZIP = False
 print('本次建置位置：',PROJECT_ROOT)
 print('本次執行環境：','Colab 雲端' if IN_COLAB else '本機 Python')
+print('初始環境紀錄：',json.dumps(INITIAL_ENVIRONMENT,ensure_ascii=False))
 ''')
 md('''## 2 建立可追溯的來源登錄
 
@@ -181,7 +187,7 @@ GitHub 提供程式倉庫；[GitHub Pages](https://docs.github.com/en/pages/gett
 
 [Colab 官方規範](https://research.google.com/colaboratory/faq.html) 對免費執行階段以外部網頁介面為主要操作方式設有限制，且執行階段會中止；因此本檔不把免費 Colab 當成持續公開的網站主機，也不自動開公開通道。Colab 內的即時應用請使用下一節筆記本表單或簡單互動版。
 
-下方完整保留本機網站啟動程式。若要老師可直接提問的公開網站，需確認部署環境後，將已驗證的正式網址填入 `PUBLIC_WEB_URL`，不預填不存在的連結。
+目前採 [GitHub公開專案](https://github.com/Jennifer-Yen/ncku-project1-laborwiki) 提供下載；[本機demo啟動說明](https://github.com/Jennifer-Yen/ncku-project1-laborwiki/blob/main/docs/LOCAL_DEMO.md) 保留原網頁，直接提問則使用本筆記本表單或 [簡單互動應用Colab](https://colab.research.google.com/github/Jennifer-Yen/ncku-project1-laborwiki/blob/main/deliverables/submission/Project1A_Colab_%E7%B0%A1%E5%96%AE%E4%BA%92%E5%8B%95%E6%87%89%E7%94%A8.ipynb)。未另部署常駐AI網站，`PUBLIC_WEB_URL`保持空白，不預填不存在的網址。
 ''')
 code('''from IPython.display import display,HTML
 import html,urllib.request,time
@@ -217,7 +223,7 @@ md('''## 12 在 Notebook 內互動查詢
 code(''.join(simple['cells'][11]['source']))
 md('''## 13 核對來源程式版本並打包
 
-SHA-256（Secure Hash Algorithm 256-bit，256位元安全雜湊演算法）用於檢查重建檔案是否與原專案一致；它不表示內容獲法律專家認證。本建置版先將跨作業系統的換行統一為 LF，再核對文字內容雜湊；1B 的原始封存位元組雜湊仍保留於 1B，不改寫正式實驗。以下驗證核心程式、來源與重建的 Wiki，再輸出可下載的網站原始碼壓縮檔，不包含模型權重。
+SHA-256（Secure Hash Algorithm 256-bit，256位元安全雜湊演算法）用於檢查重建檔案是否與原專案一致；它不表示內容獲法律專家認證。本建置版先將跨作業系統的換行統一為 LF；以 `%%writefile` 寫入的檔案明確保留結尾換行，與 IPython／Colab 的寫檔語意一致，再核對文字內容雜湊。Wiki 依實際建置內容核對。1B 的原始封存位元組雜湊仍保留於 1B，不改寫正式實驗。以下驗證核心程式、來源與重建的 Wiki，再輸出可下載的網站原始碼壓縮檔，不包含模型權重。
 ''')
 expected={**hashes,**{str(p.relative_to(ROOT)).replace('\\','/'):hashlib.sha256(p.read_text(encoding='utf-8').encode('utf-8')).hexdigest() for p in (ROOT/'wiki').glob('*.md')}}
 code('''EXPECTED_HASHES = '''+repr(expected)+'''
@@ -225,6 +231,26 @@ for name,expected in EXPECTED_HASHES.items():
     actual=hashlib.sha256((PROJECT_ROOT/name).read_text(encoding='utf-8').encode('utf-8')).hexdigest()
     assert actual==expected,'重建結果不一致：'+name
 print('來源、Wiki、檢索、模型介面、完整流程與網頁程式均校驗通過。')
+
+validation={'runtime':INITIAL_ENVIRONMENT,'model_enabled':RUN_MODEL,'source_count':len(kb.sources),'text_hashes_checked':len(EXPECTED_HASHES),'rebuilt_files_match':True,'fresh_directory':not INITIAL_ENVIRONMENT['project_directory_preexisting'],'expected_demo_verdict':'與來源不符','formal_1b_rerun':False}
+if model is not None:
+    for result in [result_b,demo_result]:
+        assert result['claims'] and result['evidence'],'模型結果缺少主張或來源'
+        assert all(c['verdict'] in ['有依據','與來源不符','資訊不足'] for c in result['claims'])
+    assert demo_result['decomposition'] and demo_result['draft_claims'],'完整流程缺少拆解或初稿'
+    tag=next(t for t in model.request('/api/tags')['models'] if t['name']==MODEL_NAME)
+    validation['model_digest']=tag['digest']
+    validation['model_name']=MODEL_NAME
+    validation['B']={'verdicts':[c['verdict'] for c in result_b['claims']],'elapsed_seconds':result_b['elapsed_seconds']}
+    validation['C']={'verdicts':[c['verdict'] for c in demo_result['claims']],'elapsed_seconds':demo_result['elapsed_seconds'],'decomposition_present':True,'draft_present':True}
+    validation['expected_verdict_observed']=all(v=='與來源不符' for result in [result_b,demo_result] for v in [c['verdict'] for c in result['claims']])
+    validation['status']='completed_with_real_B_and_C_inference'
+else:
+    validation['status']='construction_only_models_skipped'
+validation['total_build_seconds']=round(time.monotonic()-BUILD_STARTED_AT,2)
+(PROJECT_ROOT/'outputs/build-validation.json').write_text(json.dumps(validation,ensure_ascii=False,indent=2),encoding='utf-8')
+print('完整建置驗收紀錄：')
+print(json.dumps(validation,ensure_ascii=False,indent=2))
 
 import zipfile
 archive_path=PROJECT_ROOT.parent/'LaborWiki_SourceBuild.zip'
@@ -246,7 +272,7 @@ md('''## 14 個人貢獻與 AI 協助揭露草稿
 
 本建置版由專案實作整理為可重跑的步驟，不將已完成的 1B 原始作答改寫成這次 Notebook 新產生的結果。
 ''')
-nb={'cells':cells,'metadata':{'colab':{'name':'Project1A_Colab.ipynb'},'kernelspec':{'name':'python3','display_name':'Python 3','language':'python'},'language_info':{'name':'python'},'construction_notebook':True,'source_snapshot':'2026-11-20','generated_on':'2026-12-02'},'nbformat':4,'nbformat_minor':5}
+nb={'cells':cells,'metadata':{'colab':{'name':'Project1A_Colab.ipynb'},'kernelspec':{'name':'python3','display_name':'Python 3','language':'python'},'language_info':{'name':'python'},'construction_notebook':True,'source_snapshot':'2026-11-20','generated_on':'2026-12-03'},'nbformat':4,'nbformat_minor':5}
 for c in cells:
     if c['cell_type']=='code':compile(''.join(c['source']).split('\n',1)[1] if ''.join(c['source']).startswith('%%writefile') and ''.join(c['source']).splitlines()[0].endswith('.py') else ('' if ''.join(c['source']).startswith('%%writefile') else ''.join(c['source'])),'notebook','exec')
 (OUT/'Project1A_Colab.ipynb').write_text(json.dumps(nb,ensure_ascii=False,indent=1),encoding='utf-8')

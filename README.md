@@ -101,7 +101,11 @@ LABORWIKI_MODEL=qwen3:8b python3 server.py
 
 可用 `python -m unittest discover -s tests -v` 檢查程式；若已安裝 Node.js，可另用 `node tests/test_web.cjs` 檢查前端。上述檢查不代表再次執行90次模型推論。
 
-完整建置版已於本機執行22個程式格，驗證建置、匯入、檢索與打包，測試時關閉模型。原簡單互動版曾於 Colab 完成真實8B查證；1B曾於 Colab 重算封存資料。詳見 [建置驗證](deliverables/submission/support/construction-validation.json)、[Colab觀察紀錄](deliverables/submission/support/colab-validation.json)。不將語法檢查稱為完整 Colab 實跑。
+完整建置版已於 **2026年12月3日在乾淨的免費CPU Colab全程執行**：Python 3.13.18、2個CPU、約12.67 GB記憶體；初始專案目錄不存在，Ollama未預裝。22個程式格依序完成，包含來源與Wiki建立、真實檢索、官方Ollama安裝、Qwen3 8B下載、B與C推論、網頁檔案建立、互動表單、14項檔案校驗與打包。示範題的B耗時552.07秒、C耗時800.36秒，均判「與來源不符」；整體建置1454.09秒（約24分14秒）。這是單題工程驗收，不納入正式1B分數，也不代表所有法律回答皆正確。
+
+首次實跑的B、C已完成，但最後校驗發現JSON結尾換行差異；產生器已明確保留`%%writefile`會寫出的結尾換行，並在另一個乾淨Colab從頭重跑通過。詳見 [最終Colab驗收](deliverables/submission/support/colab-construction-validation-20261203.json)、[首次失敗與修正紀錄](deliverables/submission/support/colab-construction-first-run-20261203.json)。紀錄明列證據為頁面觀察與逐格核對，未冒稱已下載原始執行Notebook或模型JSON。
+
+免費CPU可能很慢；上列耗時僅代表當次環境。只檢查建置與檢索，可將`RUN_MODEL=False`，但這不算完成模型推論。較早的 [本機建置驗證](deliverables/submission/support/construction-validation.json) 與 [簡單互動版／1B Colab觀察紀錄](deliverables/submission/support/colab-validation.json) 仍保留，與本次完整建置驗收分開。
 
 ## 個人貢獻、AI協助與來源權利
 

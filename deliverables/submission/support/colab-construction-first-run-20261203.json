@@ -1,0 +1,39 @@
+{
+  "checked_date_taipei": "2026-12-03",
+  "attempt": 1,
+  "record_type": "Colab 頁面實際輸出的人工轉錄觀察；不是下載的原始模型 JSON 或已執行 Notebook",
+  "runtime": {
+    "runtime": "Colab",
+    "python": "3.13.18",
+    "platform": "Linux",
+    "cpu_count": 2,
+    "project_directory_preexisting": false,
+    "ollama_preinstalled": false
+  },
+  "model_name": "qwen3:8b",
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "test_input": "核心主張：在適用勞基法的一般平日加班情況，雇主可以不經勞工同意，強迫只能換補休。只核對這個一般規則。",
+  "B": {
+    "verdict": "與來源不符",
+    "elapsed_seconds": 621.53,
+    "displayed_reason": "資料明確指出加班換補休須協商，雇主不得強迫只補休。",
+    "cited_source": "MOL-OT"
+  },
+  "C": {
+    "verdict": "與來源不符",
+    "elapsed_seconds": 883.44,
+    "decomposition_present": true,
+    "draft_present": true,
+    "draft_verdict": "與來源不符",
+    "displayed_reason": "資料依據：平日加班前2小時按每小時工資額加給三分之一以上，再加班2小時加給三分之二以上。加班換補休須協商，雇主不得強迫只補休。補休期限屆期或契約終止未補休者，應依加班當日標準發給加班費。",
+    "cited_source": "MOL-OT"
+  },
+  "executed_code_cells": 22,
+  "status": "failed_final_file_checksum",
+  "error": "AssertionError: 重建結果不一致：data/sources.json",
+  "diagnosis": "另加只讀診斷格檢查14個檔案：13個文字雜湊完全一致；data/sources.json移除末尾換行後即符合原預期。IPython %%writefile補上結尾換行，原JSON來源沒有結尾換行。",
+  "fix": "建置產生器在%%writefile內容與預期雜湊中明確保留結尾換行；不改寫正式1B封存資料。",
+  "formal_1b_rerun": false,
+  "raw_download_archived": false,
+  "download_limitation": "瀏覽器下載事件未回傳；data:格式的匯出連結被瀏覽器安全規則拒絕。不將此觀察紀錄冒稱原始下載檔案。"
+}
