@@ -2,11 +2,11 @@
 
 NCKU Project 1A／1B：將職場對話拆解成可查證的主張，檢索臺灣勞動法規、官方問答與法院案例，再根據來源複查回答。涵蓋工讀／部分工時、試用期、工時／加班三個主題。
 
-**給老師：想實際提問，請先開啟下方「簡單互動應用」。不必下載整個專案或安裝本機模型。**
+**給使用者：想實際提問，請先開啟下方「簡單互動應用」。不必下載整個專案或安裝本機模型。**
 
 [![在 Colab 開啟簡單互動應用](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Jennifer-Yen/ncku-project1-laborwiki/blob/main/deliverables/submission/Project1A_Colab_%E7%B0%A1%E5%96%AE%E4%BA%92%E5%8B%95%E6%87%89%E7%94%A8.ipynb)
 
-## 老師如何試用（建議入口）
+## Prototype如何試用（建議入口）
 
 1. 點上方按鈕，登入自己的 Google 帳號；也可下載 [簡單互動應用 Notebook](deliverables/submission/Project1A_Colab_簡單互動應用.ipynb)，到 [Google Colab](https://colab.research.google.com/) 選「檔案 → 上傳筆記本」。
 2. 使用一般 Python 3 CPU 執行階段，選「執行階段 → 全部執行」。若 Colab 提醒筆記本由外部建立，請先閱讀程式，再決定是否執行。
