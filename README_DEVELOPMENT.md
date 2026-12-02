@@ -95,13 +95,9 @@ A：不提供資料；B：一般RAG；C：拆解＋RAG＋複查。三版同一�
 
 `python scripts/live_regression.py` 為少量虛構開發情境檢查，可加 `probation` 等主題參數。這不是1B正式評估，結果不應當作整體正確率。`python scripts/verify_coverage.py` 用標準函式庫測試與行覆蓋，不會呼叫真實模型。診斷原始輸出僅針對腳本內的虛構案例，保留於 outputs，不記錄使用者網頁對話。
 
-## 2026年11月24日報告與Colab繳交版
+## 公開版本的 Colab Notebook
 
-本次正式交付位於 `deliverables/submission/`：`Project1A_Report.docx`、`Project1B_Report.docx`、`Project1A_Colab.ipynb`、`Project1B_Colab.ipynb`。兩份 Notebook 已內嵌必要程式及封存資料，可獨立上傳 Colab；繳交請使用檔名含 `Colab` 的版本，`notebooks/` 內原有檔案保留作為早期本機版本。
-
-1B 預設重算原始90次作答，無須下載模型。1A 的免費 Colab CPU 推論可能需要十多分鐘；互動展示單次呼叫等待900秒，正式1B本機實驗仍維持原本240秒。完整操作及連結／附錄查核見繳交資料夾內說明與 `support/`。
-
-Word 內已提供個人貢獻與AI協助揭露草稿，姓名、學號、課程及教師欄位由繳交者填寫；繳交者核閱、編輯後自行轉PDF，錄影另行準備。
+教師試用、完整建置與1B分析入口見根目錄README。公開版不包含Word報告與原繳交ZIP；報告由作者自行保留。
 
 ## AI 使用揭露與授權
 

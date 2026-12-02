@@ -16,3 +16,9 @@ venv/
 .DS_Store
 Thumbs.db
 reports/qa/
+
+# 報告與私人繳交包只留在作者本機
+deliverables/submission/Project1A_Report.docx
+deliverables/submission/Project1B_Report.docx
+deliverables/Project1_Reports_Notebooks.zip
+deliverables/LaborWiki_GitHub_Source.zip

@@ -29,16 +29,14 @@ NCKU Project 1A／1B：將職場對話拆解成可查證的主張，檢索臺灣
 | 直接提問、體驗應用 | [Project1A_Colab_簡單互動應用.ipynb](deliverables/submission/Project1A_Colab_簡單互動應用.ipynb) | 自帶必要程式、資料與互動表單 |
 | 檢視 1A 完整建置流程 | [Project1A_Colab.ipynb](deliverables/submission/Project1A_Colab.ipynb) | 從來源、Wiki、RAG、模型、完整查證到網頁程式；41格、22個程式格 |
 | 重算 1B 正式實驗 | [Project1B_Colab.ipynb](deliverables/submission/Project1B_Colab.ipynb) | 預設重算封存的90次真實作答，不下載模型、不重跑推論 |
-| 閱讀 1A 報告 | [Project1A_Report.docx](deliverables/submission/Project1A_Report.docx) | 創意、需求、技術、成果、來源及 AI 協助揭露草稿 |
-| 閱讀 1B 報告 | [Project1B_Report.docx](deliverables/submission/Project1B_Report.docx) | 論文與評估方法對照、實驗、結果、限制與附錄 |
+| 操作本機 demo 網頁 | [啟動說明](docs/LOCAL_DEMO.md) · [網頁原始碼](web/) | 下載專案後，在自己的電腦啟動完整網頁與本機模型 |
 | 查看原始實驗資料 | [正式實驗資料夾](docs/project1b/run-20261123-v2/) | 30題、90次原始回答、逐題表與設定清單 |
-| 下載報告與 Notebook | [繳交檔案 ZIP](deliverables/Project1_Reports_Notebooks.zip) | 兩份 Word、三份 Colab Notebook 與佐證資料 |
 
 完整建置版會各做一次一般 RAG 與完整流程，可能比簡單互動版耗時更久。想快速體驗，選「簡單互動應用」即可。`notebooks/` 是早期本機開發版；繳交與 Colab 試用請使用上表 `deliverables/submission/` 版本。
 
 ## 下載完整專案
 
-在 GitHub 頁面選 **Code → Download ZIP**，解壓縮後即可查看全部程式、報告與資料。亦可使用 Git：
+在 GitHub 頁面選 **Code → Download ZIP**，解壓縮後即可查看網頁程式、Notebook與實驗資料；Word報告與繳交壓縮檔由作者自行保留，不在公開版本提供。亦可使用 Git：
 
 ```sh
 git clone https://github.com/Jennifer-Yen/ncku-project1-laborwiki.git
@@ -89,16 +87,16 @@ LABORWIKI_MODEL=qwen3:8b python3 server.py
 
 1B 固定30題、三版本共90次模型作答：A（直接回答）21/30、B（一般RAG）27/30、C（完整流程）28/30；中位耗時分別為19.8、45.3、80.8秒。C僅比B多符合1題，不能宣稱普遍優於一般RAG。題庫與參考標準含AI協助，未經法律專家獨立標註，也沒有真人理解度測試。
 
-方法參考及改編範圍請見 [實驗方案](docs/project1b/protocol.md)、[1B報告](deliverables/submission/Project1B_Report.docx) 與其 APA 參考文獻。原始答案保留於 `docs/project1b/run-20261123-v2/answers.jsonl`；停止的先導輪另存，不計入正式分數。
+方法參考、APA 文獻及改編範圍請見 [實驗方案](docs/project1b/protocol.md) 與 [1B Notebook](deliverables/submission/Project1B_Colab.ipynb)。原始答案保留於 `docs/project1b/run-20261123-v2/answers.jsonl`；停止的先導輪另存，不計入正式分數。
 
 ## 專案目錄與驗證
 
 - `laborwiki/`：檢索、模型介面、查證與評估程式。
-- `web/`、`server.py`：網頁介面與本機伺服器。
+- [web/](web/)、[server.py](server.py)：完整本機 demo 網頁介面與伺服器；[啟動步驟](docs/LOCAL_DEMO.md)。
 - `data/`、`wiki/`：選編來源、題庫與知識頁。
 - `scripts/`、`tests/`：建置、評估、打包與檢查工具。
 - `docs/`：設計、正式實驗與開發紀錄。
-- `deliverables/submission/`：主要報告、Notebook及佐證資料。
+- `deliverables/submission/`：三份Colab Notebook及佐證資料。
 - [開發紀錄](README_DEVELOPMENT.md)：原本的本機開發說明，部分路徑限作者環境，教師操作以上述步驟為準。
 
 可用 `python -m unittest discover -s tests -v` 檢查程式；若已安裝 Node.js，可另用 `node tests/test_web.cjs` 檢查前端。上述檢查不代表再次執行90次模型推論。
@@ -107,6 +105,6 @@ LABORWIKI_MODEL=qwen3:8b python3 server.py
 
 ## 個人貢獻、AI協助與來源權利
 
-AI助手協助需求整理、程式、來源查找與摘要、Wiki、題庫、實驗整理及報告草稿。兩份 Word 報告含「個人貢獻與 AI 協助揭露」草稿，繳交者仍需核閱並依實際參與修改、填寫封面，轉成PDF；錄影另行準備。
+AI助手協助需求整理、程式、來源查找與摘要、Wiki、題庫、實驗整理及報告草稿。公開版本的Notebook保留 AI 協助揭露。報告與課程繳交檔案由作者自行保留與整理，不提供公開下載。
 
 法律、官方資料、法院判決、新聞及論文的權利與使用條件依原始來源；本專案保留連結與出處，不轉授權第三方內容。Ollama與Qwen3依各自官方授權使用，本儲存庫不散布模型權重。本案是課堂雛型，回答須由使用者回查來源與適用條件。

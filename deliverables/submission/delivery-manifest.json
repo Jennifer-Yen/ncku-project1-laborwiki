@@ -9,21 +9,13 @@
       "bytes": 191640,
       "sha256": "7c48dd2b4702ae795c1dee30bc6a7a19c7221b9227411239ef83da46a7bcaa5c"
     },
-    "Project1A_Report.docx": {
-      "bytes": 247759,
-      "sha256": "da3d3a4731ec9f33ed1689161ccac4e51e5df380a7d8077be1ff2309b52f005c"
-    },
     "Project1B_Colab.ipynb": {
       "bytes": 194007,
       "sha256": "9618cf029453d227575f22f1e6af36178113b8ef5e50e1855f215a540c84c70b"
     },
-    "Project1B_Report.docx": {
-      "bytes": 125893,
-      "sha256": "b9d36a3cf863b7e0b01f933182bac67974fd812b1de75dfc76b88312b31c2016"
-    },
     "README_繳交與執行說明.txt": {
-      "bytes": 4577,
-      "sha256": "772cef27a94280abe708f729f5d8857879dde1a3e761558e1d10b23adb7ea10b"
+      "bytes": 579,
+      "sha256": "87fa82cbc9997b66715aa4baf3783769ab37b5c83ead7af739ba9a4c68873b1f"
     },
     "support/2024.findings-acl.813.bib": {
       "bytes": 837,
@@ -217,5 +209,6 @@
       "bytes": 3131,
       "sha256": "1f7e210f4bc7b1d513a79cd384a89b4b547e01f801f1fab4299d593279350746"
     }
-  }
+  },
+  "distribution": "公開版：報告由作者自行保留；此清單僅涵蓋公開submission內容。"
 }
