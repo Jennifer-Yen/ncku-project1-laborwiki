@@ -1,0 +1,27 @@
+{
+  "checked_date_taipei": "2026-12-03",
+  "record_type": "直接開啟GitHub版Notebook於Colab執行後的頁面觀察與逐格核對；不是下載的已執行Notebook",
+  "notebook": "Project1B_Colab.ipynb",
+  "repository_version_loaded": "4cbbf48d5db28ee19b79a7b11dc03531891f4eae",
+  "colab_url": "https://colab.research.google.com/github/Jennifer-Yen/ncku-project1-laborwiki/blob/main/deliverables/submission/Project1B_Colab.ipynb",
+  "status": "passed_archived_data_recalculation",
+  "executed_code_cells": 8,
+  "cell_indices_zero_based": [1,4,6,7,9,11,13,14],
+  "execution_counts_observed": [1,2,3,4,5,6,7,8],
+  "error_outputs_observed": 0,
+  "source_count": 13,
+  "answers_loaded": 90,
+  "source_code_and_data_checksums_passed": true,
+  "summary_recalculation_matches_archive": true,
+  "rerun_models": false,
+  "new_model_inference": false,
+  "model_download": false,
+  "variants_observed": {
+    "A": {"correct":21,"total":30,"macro_f1_displayed":0.743,"mean_seconds_displayed":20.9,"median_seconds_displayed":19.8,"specification_failures":4},
+    "B": {"correct":27,"total":30,"macro_f1_displayed":0.902,"mean_seconds_displayed":45.7,"median_seconds_displayed":45.3,"specification_failures":0},
+    "C": {"correct":28,"total":30,"macro_f1_displayed":0.933,"mean_seconds_displayed":80.0,"median_seconds_displayed":80.8,"specification_failures":0}
+  },
+  "paired_C_vs_B_observed": {"both_correct":27,"both_wrong":2,"C_only":1},
+  "first_claim_sensitivity_observed": {"A":24,"B":27,"C":28,"total_each":30},
+  "scope_limit": "只重算2026年11月23日正式v2的封存作答，未新增或改寫模型回答、題目或參考標準。畫面中的20.9／45.7／80.0秒等為原本機實驗耗時，並非這次Colab重算耗時。"
+}

@@ -107,6 +107,8 @@ LABORWIKI_MODEL=qwen3:8b python3 server.py
 
 免費CPU可能很慢；上列耗時僅代表當次環境。只檢查建置與檢索，可將`RUN_MODEL=False`，但這不算完成模型推論。較早的 [本機建置驗證](deliverables/submission/support/construction-validation.json) 與 [簡單互動版／1B Colab觀察紀錄](deliverables/submission/support/colab-validation.json) 仍保留，與本次完整建置驗收分開。
 
+1B亦於2026年12月3日從GitHub直接在Colab完成8個預設程式格，封存資料校驗及重算與原摘要一致；不下載模型、不新增90次作答。詳見 [1B Colab重算驗證](deliverables/submission/support/colab-1b-validation-20261203.json)。
+
 ## 個人貢獻、AI協助與來源權利
 
 AI助手協助需求整理、程式、來源查找與摘要、Wiki、題庫、實驗整理及報告草稿。公開版本的Notebook保留 AI 協助揭露。報告與課程繳交檔案由作者自行保留與整理，不提供公開下載。

@@ -42,6 +42,10 @@
       "bytes": 72784,
       "sha256": "ca10830373298bc0786d46c720dcc6859b6368b19c18637483d89933955634a3"
     },
+    "support/colab-1b-validation-20261203.json": {
+      "bytes": 1741,
+      "sha256": "8302c139b9f3400937f47e885a2561a22e85af1a5b1b38658338dd5c60264bfa"
+    },
     "support/colab-construction-first-run-20261203.json": {
       "bytes": 2104,
       "sha256": "b3ed5fb6eca7a4a84cae0f71aea5e81815307cdef0cc7d148ee95c776fbcfdaa"
