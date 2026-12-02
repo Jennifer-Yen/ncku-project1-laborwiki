@@ -1,0 +1,7 @@
+本機網站核心程式
+
+先從Ollama官方網站安裝服務，再執行 ollama pull qwen3:8b。
+於此資料夾使用 Python 3.10以上，在PowerShell先設定 $env:LABORWIKI_MODEL="qwen3:8b"，再執行 python server.py。
+也可執行附帶的啟動8B.ps1。開啟 http://127.0.0.1:8765/。
+不含模型權重，不需要付費API。完整Colab獨立程式請用上層Project1A_Colab.ipynb。
+1B實驗檔案與網站分開，網站不呈現研究比較模式。

@@ -1,0 +1,221 @@
+{
+  "created_date_taipei": "2026-12-02",
+  "files": {
+    "Project1A_Colab.ipynb": {
+      "bytes": 128162,
+      "sha256": "6f4ffbab898a46028fa6326212606dc7b076c533a25c7c0a722a3de3e9f35c83"
+    },
+    "Project1A_Colab_簡單互動應用.ipynb": {
+      "bytes": 191640,
+      "sha256": "7c48dd2b4702ae795c1dee30bc6a7a19c7221b9227411239ef83da46a7bcaa5c"
+    },
+    "Project1A_Report.docx": {
+      "bytes": 247759,
+      "sha256": "da3d3a4731ec9f33ed1689161ccac4e51e5df380a7d8077be1ff2309b52f005c"
+    },
+    "Project1B_Colab.ipynb": {
+      "bytes": 194007,
+      "sha256": "9618cf029453d227575f22f1e6af36178113b8ef5e50e1855f215a540c84c70b"
+    },
+    "Project1B_Report.docx": {
+      "bytes": 125893,
+      "sha256": "b9d36a3cf863b7e0b01f933182bac67974fd812b1de75dfc76b88312b31c2016"
+    },
+    "README_繳交與執行說明.txt": {
+      "bytes": 4577,
+      "sha256": "772cef27a94280abe708f729f5d8857879dde1a3e761558e1d10b23adb7ea10b"
+    },
+    "support/2024.findings-acl.813.bib": {
+      "bytes": 837,
+      "sha256": "e1a810a66e393ff44917dfb536cc493c2b19b32ee8b373d1130092d3384dc05f"
+    },
+    "support/2024.nllp-1.14.bib": {
+      "bytes": 853,
+      "sha256": "5b2029c460dac7b728ddb1d977bcfaf6dfdcec17d3d70513d6233e4b8483e482"
+    },
+    "support/colab-1a-final.jpg": {
+      "bytes": 98395,
+      "sha256": "70d6e242ce36e4b97d4fed5f68dd8d94a20ce2ad1513e5661bdda2a863eb69de"
+    },
+    "support/colab-1b-final.jpg": {
+      "bytes": 72784,
+      "sha256": "ca10830373298bc0786d46c720dcc6859b6368b19c18637483d89933955634a3"
+    },
+    "support/colab-validation.json": {
+      "bytes": 3465,
+      "sha256": "c9832ad35e6be4f69fdf1db7ff0f13de74739c736eb4c1c18102bedb5920f472"
+    },
+    "support/construction-validation.json": {
+      "bytes": 995,
+      "sha256": "19e1372e7f6ce36057f5c41006090c8a2a7065e0a4efa9afd50994aa1cde5061"
+    },
+    "support/D18-1233.bib": {
+      "bytes": 837,
+      "sha256": "6945d9e175e6e618315c46db360fe2dfc49ce9f124e883c7e6d0bf59633bd663"
+    },
+    "support/link-audit.json": {
+      "bytes": 12865,
+      "sha256": "e0216082ce1da4b0e2864d8e0c1ab4c647b71d5dfe281893bb5af4e5dc910617"
+    },
+    "support/N18-1074.bib": {
+      "bytes": 765,
+      "sha256": "908b5f05feca34f8e34b2746b0b4e7f072453eb7e689a30e28411a0e294dd7c8"
+    },
+    "support/notebook-form-routing.json": {
+      "bytes": 886,
+      "sha256": "0616c2c0fd389da8151c4acd9ee2a4b7e28c4f0b23ad7331430a25e05ebc45e1"
+    },
+    "support/sources.json": {
+      "bytes": 12485,
+      "sha256": "c0f23937235fdad35e6f98866f08aca947b9995f4edca989b2e78dc0b362391f"
+    },
+    "support/verification.json": {
+      "bytes": 1279,
+      "sha256": "5685e6419c50da47da4802ae4164ff901452f010b9557427fde9d11bad61b163"
+    },
+    "support/pilot-excluded/answers.jsonl": {
+      "bytes": 114776,
+      "sha256": "a9c41a42b74c978ee73c4a00f05212c4cdd122439e89492ba95f86cfeec07df4"
+    },
+    "support/pilot-excluded/cases.json": {
+      "bytes": 12634,
+      "sha256": "3e2b3937bfb03f95bf27d94e759b077f7de6983c29e9a17d019235d335a0b97d"
+    },
+    "support/pilot-excluded/manifest.json": {
+      "bytes": 9408,
+      "sha256": "7511474d7c34669a917c86b35bf5c841a06818bc270b1b81a7b52825f0bc369d"
+    },
+    "support/prototype/server.py": {
+      "bytes": 6252,
+      "sha256": "e1845709237c960ba6e49f9c9282d442c15b8dc486eab4f3a5c576bff462109f"
+    },
+    "support/prototype/啟動8B.ps1": {
+      "bytes": 97,
+      "sha256": "27c2763c5e0160f7c73b664b5d671ecd600b03c701b1f18e199514ecdd4e56c7"
+    },
+    "support/prototype/啟動說明.txt": {
+      "bytes": 475,
+      "sha256": "e026e3c3d8cc0eef0339323421d028a1b6b56a698118d26b81457ef349658e63"
+    },
+    "support/run-20261123-v2/accuracy.svg": {
+      "bytes": 906,
+      "sha256": "7b5f407daaaa9044416ce50030e160d4f9527bdb7980dac24e9bcbf9febf81e9"
+    },
+    "support/run-20261123-v2/answers.jsonl": {
+      "bytes": 984430,
+      "sha256": "424d9b3431d59fb938676b744a8c4d4e1539070b5fd3d5d0484b351dba0a4a38"
+    },
+    "support/run-20261123-v2/cases.json": {
+      "bytes": 12634,
+      "sha256": "3e2b3937bfb03f95bf27d94e759b077f7de6983c29e9a17d019235d335a0b97d"
+    },
+    "support/run-20261123-v2/interpretation.md": {
+      "bytes": 4117,
+      "sha256": "889ce6c4f82b2a6ee8d05c674b672d88e6f81266cddaa449c08e08245dcfe62e"
+    },
+    "support/run-20261123-v2/latency.svg": {
+      "bytes": 937,
+      "sha256": "3ddac6d0705179e218a0ef7b652a2685ceb2d94344242710a6cc2f3c1da6de35"
+    },
+    "support/run-20261123-v2/manifest.json": {
+      "bytes": 9252,
+      "sha256": "0944d6cc055deef775cdba0375e33c29b6f074217799cb4dc73c299619167b9d"
+    },
+    "support/run-20261123-v2/report-preview.jpg": {
+      "bytes": 78408,
+      "sha256": "d0eae11ca60d9ea42899ead62aa00a8e919e65d0484c79021a9beed7376b323f"
+    },
+    "support/run-20261123-v2/report.html": {
+      "bytes": 74622,
+      "sha256": "fb0cff75737543fd934502cc990dd5fc4717b9ec13f02688ae4a885e396e079d"
+    },
+    "support/run-20261123-v2/result.md": {
+      "bytes": 743,
+      "sha256": "49db2bd2400b15e0d372a22735ee06b34cfdd024a05a984c42fc15afcc7504b0"
+    },
+    "support/run-20261123-v2/results.csv": {
+      "bytes": 16174,
+      "sha256": "98c76e85aaba7802fdf66b68528fe7e51cbaa025e6a49a6eb7d98258ce6590a4"
+    },
+    "support/run-20261123-v2/sensitivity.json": {
+      "bytes": 161,
+      "sha256": "b20bb10462e67faa3d44f6b984fb40756a9f4392060252dc08f4a266270cfc00"
+    },
+    "support/run-20261123-v2/summary.json": {
+      "bytes": 5813,
+      "sha256": "4ca4f8ea06551097e900ea8c64ae1d1ffeaa55f1453adc0b5efcffef25994aa4"
+    },
+    "support/wiki/hours.md": {
+      "bytes": 4855,
+      "sha256": "f64b0ae4e270e8940b8644855f0e2e30b27ab46e66b59318b1770bdca0518619"
+    },
+    "support/wiki/index.md": {
+      "bytes": 132,
+      "sha256": "5a91e6d0370c71d00cc648c0c8774548800981bbb8487b678f9db357cc16ac3c"
+    },
+    "support/wiki/part_time.md": {
+      "bytes": 3839,
+      "sha256": "3421e5799f1a44c2c9d2bdd4594194daea6e5af2e51e32634aba1724bc1828a5"
+    },
+    "support/wiki/probation.md": {
+      "bytes": 3131,
+      "sha256": "1f7e210f4bc7b1d513a79cd384a89b4b547e01f801f1fab4299d593279350746"
+    },
+    "support/prototype/data/sources.json": {
+      "bytes": 12485,
+      "sha256": "c0f23937235fdad35e6f98866f08aca947b9995f4edca989b2e78dc0b362391f"
+    },
+    "support/prototype/laborwiki/benchmark.py": {
+      "bytes": 4727,
+      "sha256": "ffe30efa6af30d96f9d044e4022e24b0e04087a4f77457e6196a56102ad8be09"
+    },
+    "support/prototype/laborwiki/engine.py": {
+      "bytes": 4645,
+      "sha256": "61401471d5d3320c1fa685d7f059622b14f3ef871567e6db23d7f891d60de08b"
+    },
+    "support/prototype/laborwiki/evaluation.py": {
+      "bytes": 4146,
+      "sha256": "7455b33db377621d503eef3633a8a61687c272be44f1885bfe9b0bdeec602ee2"
+    },
+    "support/prototype/laborwiki/model.py": {
+      "bytes": 5107,
+      "sha256": "9f5b24ce4d494067ccf3801cf32265c0a56c070e7fb632711b5f90d27eace043"
+    },
+    "support/prototype/laborwiki/pipeline.py": {
+      "bytes": 20186,
+      "sha256": "efe524f07b410b85a33c6f10e6a62b8394432951006108f9df12353cd180564b"
+    },
+    "support/prototype/laborwiki/__init__.py": {
+      "bytes": 65,
+      "sha256": "14773a2e8338878e1788ac187bfe88a7d5fb5acaddc1c1409c951b0b10f22c7f"
+    },
+    "support/prototype/web/app.js": {
+      "bytes": 15164,
+      "sha256": "86bf7292a19be45777016bbe528ae2c0003311cc719b82a9c70f9bc94096448e"
+    },
+    "support/prototype/web/index.html": {
+      "bytes": 6345,
+      "sha256": "1ffcfdd9a8b13155f137e0187b8f0a3fa764f9a046b456959933789fd9c6219b"
+    },
+    "support/prototype/web/style.css": {
+      "bytes": 15149,
+      "sha256": "c65d42cd884568c6630e82bc2bc9fd1c4632bcb681b0da9ed19317184d324cf8"
+    },
+    "support/prototype/wiki/hours.md": {
+      "bytes": 4855,
+      "sha256": "f64b0ae4e270e8940b8644855f0e2e30b27ab46e66b59318b1770bdca0518619"
+    },
+    "support/prototype/wiki/index.md": {
+      "bytes": 132,
+      "sha256": "5a91e6d0370c71d00cc648c0c8774548800981bbb8487b678f9db357cc16ac3c"
+    },
+    "support/prototype/wiki/part_time.md": {
+      "bytes": 3839,
+      "sha256": "3421e5799f1a44c2c9d2bdd4594194daea6e5af2e51e32634aba1724bc1828a5"
+    },
+    "support/prototype/wiki/probation.md": {
+      "bytes": 3131,
+      "sha256": "1f7e210f4bc7b1d513a79cd384a89b4b547e01f801f1fab4299d593279350746"
+    }
+  }
+}

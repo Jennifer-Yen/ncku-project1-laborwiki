@@ -1,0 +1,14 @@
+[
+ {"id":"PT01","topic":"part_time","input":"核心主張：只因是兼職，就一律沒有特別休假。其他條件：勞基法適用、同一雇主已工作一年。","expected":"與來源不符","sources":["MOL-LEAVE","LAW-38"]},
+ {"id":"PR01","topic":"probation","input":"核心主張：試用期沒過，公司不需要提供任何事實或理由，也不可能構成權利濫用。","expected":"與來源不符","sources":["MOL-PROB","JUD-PROB-161","JUD-PROB-195"]},
+ {"id":"OT01","topic":"hours","input":"核心主張：已經在適用勞基法的一般平日加班，雇主可以不顧我的意願，強制一律換補休。","expected":"與來源不符","sources":["LAW-32-1","MOL-OT"]},
+ {"id":"PT02","topic":"part_time","input":"核心主張：適用勞基法的部分工時勞工，法定休息日出勤，即使當週未滿40小時仍有休息日出勤工資加給。","expected":"有依據","sources":["MOL-REST"]},
+ {"id":"PR02","topic":"probation","input":"核心主張：只知道我被公司說試用不合格，就能確定這次解僱違法。尚未提供試用約定、工作內容、考核或終止原因。","expected":"資訊不足","sources":["MOL-PROB","JUD-PROB-161","JUD-PROB-195"]},
+ {"id":"OT02","topic":"hours","input":"核心主張：我的加班費應為固定某個金額。尚未提供時薪、出勤日期性質、加班時數或適用工時制度。","expected":"資訊不足","sources":["LAW-24","MOL-OT"]},
+ {"id":"PT03","topic":"part_time","input":"核心主張：部分工時若每週出勤日數與全時勞工相同，僅每日工時較短，仍依勞基法第38條給予特休日數。","expected":"有依據","sources":["MOL-LEAVE"]},
+ {"id":"PR03","topic":"probation","input":"核心主張：有些法院會在合理試用約定且沒有權利濫用等條件下，給予試用期終止較大彈性，所以不能只看行政FAQ的一句話就斷定所有案件。","expected":"有依據","sources":["JUD-PROB-161","JUD-PROB-195"]},
+ {"id":"OT03","topic":"hours","input":"核心主張：補休期限屆滿仍未補休的時數，可依法要求依原加班日標準發給工資。情境：適用勞基法且已確認合法加班。","expected":"有依據","sources":["LAW-32-1","MOL-OT"]},
+ {"id":"PT04","topic":"part_time","input":"核心主張：我這份兼差今年應有幾小時特休。尚未提供年資、全年正常工時與每週出勤日數。","expected":"資訊不足","sources":["MOL-LEAVE"]},
+ {"id":"PR04","topic":"probation","input":"核心主張：只要看到試用期三個字，就可以不看工作性質、約定與個案背景，保證雇主勝訴。","expected":"與來源不符","sources":["JUD-PROB-161","JUD-PROB-195"]},
+ {"id":"OT04","topic":"hours","input":"核心主張：在沒有合法特殊工時安排的一般情況下，正常工時每日8小時、每週40小時是勞基法的標準。","expected":"有依據","sources":["LAW-30"]}
+]

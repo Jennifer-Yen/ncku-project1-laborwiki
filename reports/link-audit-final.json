@@ -1,0 +1,247 @@
+{
+  "checked_at_utc": "2026-11-23T13:55:15.842611+00:00",
+  "scope": "來源附錄與報告引用URL，HTTP狀態不是法律內容背書",
+  "rows": [
+    {
+      "name": "勞動基準法第38條：特別休假",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
+      "http_status": null,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Missing Subject Key Identifier (_ssl.c:1081)>",
+      "access": "自動存取失敗，需另以瀏覽器或網頁工具查驗，不直接認定連結失效",
+      "verified": true,
+      "verified_title": "勞動基準法",
+      "method": "2026-11-24 網頁內容工具開啟官方原站並核對題名及相關文字；原 Python 憑證驗證失敗紀錄仍保留。"
+    },
+    {
+      "name": "勞動部問答：部分工時的休息日出勤",
+      "url": "https://www.mol.gov.tw/1607/28690/2282/2284/2292/7246/",
+      "http_status": null,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Missing Subject Key Identifier (_ssl.c:1081)>",
+      "access": "自動存取失敗，需另以瀏覽器或網頁工具查驗，不直接認定連結失效",
+      "verified": true,
+      "verified_title": "按時計酬（或按日計酬）之部分工時勞工，是否有休息日規定的適用？",
+      "method": "2026-11-24 網頁內容工具開啟官方原站並核對題名及相關文字；原 Python 憑證驗證失敗紀錄仍保留。"
+    },
+    {
+      "name": "勞動部問答：部分工時特別休假怎麼給",
+      "url": "https://www.mol.gov.tw/1607/28690/2282/2284/2292/81202/",
+      "http_status": null,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Missing Subject Key Identifier (_ssl.c:1081)>",
+      "access": "自動存取失敗，需另以瀏覽器或網頁工具查驗，不直接認定連結失效",
+      "verified": true,
+      "verified_title": "部分工時勞工應如何計給特別休假?",
+      "method": "2026-11-24 網頁內容工具開啟官方原站並核對題名及相關文字；原 Python 憑證驗證失敗紀錄仍保留。"
+    },
+    {
+      "name": "勞動部問答：試用期間的約定與終止",
+      "url": "https://www.mol.gov.tw/1607/28690/2282/2326/2288/7100/",
+      "http_status": null,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Missing Subject Key Identifier (_ssl.c:1081)>",
+      "access": "自動存取失敗，需另以瀏覽器或網頁工具查驗，不直接認定連結失效",
+      "verified": true,
+      "verified_title": "勞工之試用有無期間之限制？",
+      "method": "2026-11-24 網頁內容工具開啟官方原站並核對題名及相關文字；原 Python 憑證驗證失敗紀錄仍保留。"
+    },
+    {
+      "name": "勞動部：加班費與補休",
+      "url": "https://www.mol.gov.tw/1607/28162/28166/28180/81521/81707/",
+      "http_status": null,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Missing Subject Key Identifier (_ssl.c:1081)>",
+      "access": "自動存取失敗，需另以瀏覽器或網頁工具查驗，不直接認定連結失效",
+      "verified": true,
+      "verified_title": "加班費計算",
+      "method": "2026-11-24 網頁內容工具開啟官方原站並核對題名及相關文字；原 Python 憑證驗證失敗紀錄仍保留。"
+    },
+    {
+      "name": "臺北地院114年度勞簡字第161號：試用期不適任考核",
+      "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TPDV%2C114%2C%E5%8B%9E%E7%B0%A1%2C161%2C20260508%2C1",
+      "http_status": null,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Missing Subject Key Identifier (_ssl.c:1081)>",
+      "access": "自動存取失敗，需另以瀏覽器或網頁工具查驗，不直接認定連結失效",
+      "verified": true,
+      "verified_title": "臺灣臺北地方法院114年度勞簡字第161號民事判決",
+      "method": "2026-11-24 網頁內容工具開啟官方原站並核對題名及相關文字；原 Python 憑證驗證失敗紀錄仍保留。"
+    },
+    {
+      "name": "臺北地院114年度勞訴字第195號：終止權保留說",
+      "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TPDV%2C114%2C%E5%8B%9E%E8%A8%B4%2C195%2C20250829%2C1",
+      "http_status": null,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Missing Subject Key Identifier (_ssl.c:1081)>",
+      "access": "自動存取失敗，需另以瀏覽器或網頁工具查驗，不直接認定連結失效",
+      "verified": true,
+      "verified_title": "臺灣臺北地方法院114年度勞訴字第195號民事判決",
+      "method": "2026-11-24 網頁內容工具開啟官方原站並核對題名及相關文字；原 Python 憑證驗證失敗紀錄仍保留。"
+    },
+    {
+      "name": "工讀專案勞檢結果：青年勞動權益的現實背景",
+      "url": "https://www.cna.com.tw/news/ahel/202607310234.aspx",
+      "http_status": 200,
+      "final_url": "https://www.cna.com.tw/news/ahel/202607310234.aspx",
+      "page_title": "工讀生勞檢434家開罰1581萬 1/4連2年違法 | 生活 | 中央社 CNA",
+      "bytes_checked": 127430,
+      "access": "HTTP可讀；標題另與人工／網頁內容核對",
+      "verified": true,
+      "method": "HTTPS 自動讀取，核對網頁標題"
+    },
+    {
+      "name": "2026-11-20減班休息補貼報導：政策有日期與適用條件",
+      "url": "https://www.cna.com.tw/news/ahel/202611200092.aspx",
+      "http_status": 200,
+      "final_url": "https://www.cna.com.tw/news/ahel/202611200092.aspx",
+      "page_title": "減班休息薪資補貼延長實施6個月 機械設備製造等3行業適用 | 生活 | 中央社 CNA",
+      "bytes_checked": 136216,
+      "access": "HTTP可讀；標題另與人工／網頁內容核對",
+      "verified": true,
+      "method": "HTTPS 自動讀取，核對網頁標題"
+    },
+    {
+      "name": "FEVER",
+      "url": "https://aclanthology.org/N18-1074/",
+      "http_status": 200,
+      "final_url": "https://aclanthology.org/N18-1074/",
+      "page_title": "FEVER: a Large-scale Dataset for Fact Extraction and VERification - ACL Anthology",
+      "bytes_checked": 42142,
+      "access": "HTTP可讀；標題另與人工／網頁內容核對",
+      "verified": true,
+      "method": "HTTPS 自動讀取，核對網頁標題"
+    },
+    {
+      "name": "法律問答來源支持",
+      "url": "https://aclanthology.org/2024.nllp-1.14/",
+      "http_status": 200,
+      "final_url": "https://aclanthology.org/2024.nllp-1.14/",
+      "page_title": "Measuring the Groundedness of Legal Question-Answering Systems - ACL Anthology",
+      "bytes_checked": 46516,
+      "access": "HTTP可讀；標題另與人工／網頁內容核對",
+      "verified": true,
+      "method": "HTTPS 自動讀取，核對網頁標題"
+    },
+    {
+      "name": "ShARC",
+      "url": "https://aclanthology.org/D18-1233/",
+      "http_status": 200,
+      "final_url": "https://aclanthology.org/D18-1233/",
+      "page_title": "Interpretation of Natural Language Rules in Conversational Machine Reading - ACL Anthology",
+      "bytes_checked": 47186,
+      "access": "HTTP可讀；標題另與人工／網頁內容核對",
+      "verified": true,
+      "method": "HTTPS 自動讀取，核對網頁標題"
+    },
+    {
+      "name": "FreshLLMs",
+      "url": "https://aclanthology.org/2024.findings-acl.813/",
+      "http_status": 200,
+      "final_url": "https://aclanthology.org/2024.findings-acl.813/",
+      "page_title": "FreshLLMs: Refreshing Large Language Models with Search Engine Augmentation - ACL Anthology",
+      "bytes_checked": 47088,
+      "access": "HTTP可讀；標題另與人工／網頁內容核對",
+      "verified": true,
+      "method": "HTTPS 自動讀取，核對網頁標題"
+    },
+    {
+      "name": "新北工讀新聞",
+      "url": "https://www.cna.com.tw/news/ahel/202505260250.aspx",
+      "http_status": 200,
+      "final_url": "https://www.cna.com.tw/news/ahel/202505260250.aspx",
+      "page_title": "工讀生加班費常被消失 新北6月啟動專案勞檢 | 生活 | 中央社 CNA",
+      "bytes_checked": 121320,
+      "access": "HTTP可讀；標題另與人工／網頁內容核對",
+      "verified": true,
+      "method": "HTTPS 自動讀取，核對網頁標題"
+    },
+    {
+      "name": "試用期新聞",
+      "url": "https://udn.com/news/story/7321/9667261",
+      "http_status": 200,
+      "final_url": "https://udn.com/news/story/7321/9667261",
+      "page_title": "試用期寫不出C語言程式被炒 竹科工程師15年後提告結果曝 | 法律前線 | 社會 | 聯合新聞網",
+      "bytes_checked": 189632,
+      "access": "HTTP可讀；標題另與人工／網頁內容核對",
+      "verified": true,
+      "method": "HTTPS 自動讀取，核對網頁標題"
+    },
+    {
+      "name": "補班日新聞",
+      "url": "https://www.cna.com.tw/news/ahel/202502070165.aspx",
+      "http_status": 200,
+      "final_url": "https://www.cna.com.tw/news/ahel/202502070165.aspx",
+      "page_title": "8日補班日 勞動部：雇主不得強迫請特休 | 生活 | 中央社 CNA",
+      "bytes_checked": 123204,
+      "access": "HTTP可讀；標題另與人工／網頁內容核對",
+      "verified": true,
+      "method": "HTTPS 自動讀取，核對網頁標題"
+    },
+    {
+      "name": "Ollama Linux",
+      "url": "https://docs.ollama.com/linux",
+      "http_status": 200,
+      "final_url": "https://docs.ollama.com/linux",
+      "page_title": "Linux - Ollama",
+      "bytes_checked": 224591,
+      "access": "HTTP可讀；標題另與人工／網頁內容核對",
+      "verified": true,
+      "method": "HTTPS 自動讀取，核對網頁標題"
+    },
+    {
+      "name": "Qwen3 8B",
+      "url": "https://ollama.com/library/qwen3:8b",
+      "http_status": 200,
+      "final_url": "https://ollama.com/library/qwen3:8b",
+      "page_title": "qwen3:8b",
+      "bytes_checked": 74564,
+      "access": "HTTP可讀；標題另與人工／網頁內容核對",
+      "verified": true,
+      "method": "HTTPS 自動讀取，核對網頁標題"
+    },
+    {
+      "name": "Colab說明",
+      "url": "https://research.google.com/colaboratory/faq.html",
+      "http_status": 200,
+      "final_url": "https://research.google.com/colaboratory/faq.html",
+      "page_title": "Google Colab",
+      "bytes_checked": 48278,
+      "access": "HTTP可讀；標題另與人工／網頁內容核對",
+      "verified": true,
+      "method": "HTTPS 自動讀取，核對網頁標題"
+    },
+    {
+      "name": "論文 DOI N18-1074",
+      "url": "https://doi.org/10.18653/v1/N18-1074",
+      "http_status": 200,
+      "verified": true,
+      "method": "2026-11-24 系統 HTTPS 用戶端追蹤重新導向至 ACL Anthology；以出版機構 BibTeX 核對作者、題名、年份、頁碼及 DOI。",
+      "final_url": "https://aclanthology.org/N18-1074/"
+    },
+    {
+      "name": "論文 DOI D18-1233",
+      "url": "https://doi.org/10.18653/v1/D18-1233",
+      "http_status": 200,
+      "verified": true,
+      "method": "2026-11-24 系統 HTTPS 用戶端追蹤重新導向至 ACL Anthology；以出版機構 BibTeX 核對作者、題名、年份、頁碼及 DOI。",
+      "final_url": "https://aclanthology.org/D18-1233/"
+    },
+    {
+      "name": "論文 DOI 2024.nllp-1.14",
+      "url": "https://doi.org/10.18653/v1/2024.nllp-1.14",
+      "http_status": 200,
+      "verified": true,
+      "method": "2026-11-24 系統 HTTPS 用戶端追蹤重新導向至 ACL Anthology；以出版機構 BibTeX 核對作者、題名、年份、頁碼及 DOI。",
+      "final_url": "https://aclanthology.org/2024.nllp-1.14/"
+    },
+    {
+      "name": "論文 DOI 2024.findings-acl.813",
+      "url": "https://doi.org/10.18653/v1/2024.findings-acl.813",
+      "http_status": 200,
+      "verified": true,
+      "method": "2026-11-24 系統 HTTPS 用戶端追蹤重新導向至 ACL Anthology；以出版機構 BibTeX 核對作者、題名、年份、頁碼及 DOI。",
+      "final_url": "https://aclanthology.org/2024.findings-acl.813/"
+    },
+    {
+      "name": "課程影片資料夾",
+      "url": "https://drive.google.com/drive/folders/1-5e6dMJnbUOhBxBGIwtv34X3BnhTqs_5",
+      "verified": true,
+      "method": "已以瀏覽器開啟資料夾及影片，核對1A／1B與繳交規範；不是論文或法規依據。"
+    }
+  ],
+  "final_checked_date_taipei": "2026-11-24"
+}

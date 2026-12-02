@@ -1,0 +1,29 @@
+{
+  "checked_date_taipei": "2026-12-02",
+  "report_visual_review_date": "2026-11-24",
+  "reference_link_check_date": "2026-11-24",
+  "construction_notebook_validation": "See construction-validation.json; local build execution without model calls; not a new full Colab run",
+  "reports": {
+    "A": {
+      "pages": 19,
+      "characters_including_tables": 13747,
+      "hyperlinks": 20,
+      "sha256": "da3d3a4731ec9f33ed1689161ccac4e51e5df380a7d8077be1ff2309b52f005c",
+      "all_pages_rendered_and_visually_reviewed": true,
+      "notebook_code_cells": 22
+    },
+    "B": {
+      "pages": 27,
+      "characters_including_tables": 18591,
+      "hyperlinks": 20,
+      "sha256": "b9d36a3cf863b7e0b01f933182bac67974fd812b1de75dfc76b88312b31c2016",
+      "all_pages_rendered_and_visually_reviewed": true,
+      "notebook_code_cells": 8
+    }
+  },
+  "reference_links_checked": 24,
+  "frozen_answers_sha256": "424d9b3431d59fb938676b744a8c4d4e1539070b5fd3d5d0484b351dba0a4a38",
+  "notebook_1b_local_default_analysis": "8 code cells executed; all archived statistics match",
+  "colab_verification": "See colab-validation.json for observed runtime results; local syntax checks are not called Colab execution.",
+  "not_independently_expert_validated": true
+}

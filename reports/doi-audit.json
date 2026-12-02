@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://doi.org/10.18653/v1/N18-1074",
+    "error": "Operation is not valid due to the current state of the object."
+  },
+  {
+    "url": "https://doi.org/10.18653/v1/2024.nllp-1.14",
+    "status": 200,
+    "final": "https://aclanthology.org/2024.nllp-1.14/"
+  },
+  {
+    "url": "https://doi.org/10.18653/v1/D18-1233",
+    "error": "Operation is not valid due to the current state of the object."
+  },
+  {
+    "url": "https://doi.org/10.18653/v1/2024.findings-acl.813",
+    "status": 200,
+    "final": "https://aclanthology.org/2024.findings-acl.813/"
+  }
+]

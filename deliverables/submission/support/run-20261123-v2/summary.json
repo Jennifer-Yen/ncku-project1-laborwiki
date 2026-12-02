@@ -1,0 +1,226 @@
+{
+  "variants": [
+    {
+      "variant": "A",
+      "total": 30,
+      "completed": 26,
+      "errors": 4,
+      "correct": 21,
+      "accuracy_all": 0.7,
+      "accuracy_completed": 0.8076923076923077,
+      "macro_f1": 0.7433155080213905,
+      "per_class": {
+        "有依據": {
+          "support": 10,
+          "precision": 0.8571428571428571,
+          "recall": 0.6,
+          "f1": 0.7058823529411765
+        },
+        "與來源不符": {
+          "support": 10,
+          "precision": 0.8571428571428571,
+          "recall": 0.6,
+          "f1": 0.7058823529411765
+        },
+        "資訊不足": {
+          "support": 10,
+          "precision": 0.75,
+          "recall": 0.9,
+          "f1": 0.8181818181818182
+        }
+      },
+      "confusion": {
+        "有依據": {
+          "有依據": 6,
+          "與來源不符": 1,
+          "資訊不足": 1,
+          "技術失敗": 2
+        },
+        "與來源不符": {
+          "與來源不符": 6,
+          "資訊不足": 2,
+          "有依據": 1,
+          "技術失敗": 1
+        },
+        "資訊不足": {
+          "資訊不足": 9,
+          "技術失敗": 1
+        }
+      },
+      "confident_on_insufficient": 0,
+      "abstained_on_answerable": 3,
+      "median_seconds_all": 19.8445,
+      "max_seconds": 36.086,
+      "total_seconds": 627.483,
+      "model_calls": 30,
+      "output_tokens": 4399,
+      "retries_completed": 0,
+      "reference_retrieval_coverage": null,
+      "reference_citation_coverage": null,
+      "model_disagreements": 0
+    },
+    {
+      "variant": "B",
+      "total": 30,
+      "completed": 30,
+      "errors": 0,
+      "correct": 27,
+      "accuracy_all": 0.9,
+      "accuracy_completed": 0.9,
+      "macro_f1": 0.9019408424442749,
+      "per_class": {
+        "有依據": {
+          "support": 10,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8888888888888888
+        },
+        "與來源不符": {
+          "support": 10,
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526315
+        },
+        "資訊不足": {
+          "support": 10,
+          "precision": 0.7692307692307693,
+          "recall": 1.0,
+          "f1": 0.8695652173913043
+        }
+      },
+      "confusion": {
+        "有依據": {
+          "有依據": 8,
+          "資訊不足": 2
+        },
+        "與來源不符": {
+          "與來源不符": 9,
+          "資訊不足": 1
+        },
+        "資訊不足": {
+          "資訊不足": 10
+        }
+      },
+      "confident_on_insufficient": 0,
+      "abstained_on_answerable": 3,
+      "median_seconds_all": 45.299,
+      "max_seconds": 52.628,
+      "total_seconds": 1370.935,
+      "model_calls": 30,
+      "output_tokens": 4220,
+      "retries_completed": 0,
+      "reference_retrieval_coverage": 1.0,
+      "reference_citation_coverage": 0.9722222222222222,
+      "model_disagreements": 0
+    },
+    {
+      "variant": "C",
+      "total": 30,
+      "completed": 30,
+      "errors": 0,
+      "correct": 28,
+      "accuracy_all": 0.9333333333333333,
+      "accuracy_completed": 0.9333333333333333,
+      "macro_f1": 0.9326599326599326,
+      "per_class": {
+        "有依據": {
+          "support": 10,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8888888888888888
+        },
+        "與來源不符": {
+          "support": 10,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "資訊不足": {
+          "support": 10,
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1": 0.9090909090909091
+        }
+      },
+      "confusion": {
+        "有依據": {
+          "有依據": 8,
+          "資訊不足": 2
+        },
+        "與來源不符": {
+          "與來源不符": 10
+        },
+        "資訊不足": {
+          "資訊不足": 10
+        }
+      },
+      "confident_on_insufficient": 0,
+      "abstained_on_answerable": 2,
+      "median_seconds_all": 80.8215,
+      "max_seconds": 96.374,
+      "total_seconds": 2401.348,
+      "model_calls": 90,
+      "output_tokens": 7968,
+      "retries_completed": 0,
+      "reference_retrieval_coverage": 1.0,
+      "reference_citation_coverage": 0.8722222222222222,
+      "model_disagreements": 2
+    }
+  ],
+  "paired_C_vs_B": {
+    "both_correct": 27,
+    "both_wrong": 2,
+    "C_only": 1
+  },
+  "delta_C_minus_B": 0.03333333333333333,
+  "topics": {
+    "hours": {
+      "A": {
+        "correct": 8,
+        "total": 10
+      },
+      "B": {
+        "correct": 9,
+        "total": 10
+      },
+      "C": {
+        "correct": 9,
+        "total": 10
+      }
+    },
+    "part_time": {
+      "A": {
+        "correct": 7,
+        "total": 10
+      },
+      "B": {
+        "correct": 8,
+        "total": 10
+      },
+      "C": {
+        "correct": 9,
+        "total": 10
+      }
+    },
+    "probation": {
+      "A": {
+        "correct": 6,
+        "total": 10
+      },
+      "B": {
+        "correct": 10,
+        "total": 10
+      },
+      "C": {
+        "correct": 10,
+        "total": 10
+      }
+    }
+  },
+  "inference": "descriptive only; curated cases share rules, no population p-values/CI",
+  "primary": "correct single-core verdict / all scheduled cases including technical failures",
+  "run_id": "run-20261123-v2",
+  "raw_sha256": "424d9b3431d59fb938676b744a8c4d4e1539070b5fd3d5d0484b351dba0a4a38",
+  "metric_code_sha256": "ffe30efa6af30d96f9d044e4022e24b0e04087a4f77457e6196a56102ad8be09",
+  "report_code_sha256": "ef7b28cc56ab727cde9238d721788922e44e67cbf10e9af945c952389159a3c7"
+}

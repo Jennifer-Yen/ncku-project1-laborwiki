@@ -1,0 +1,3 @@
+# Python >= 3.10. Core app, local model adapter and evaluation use only stdlib.
+# Optional notebook UI: pip install jupyterlab
+# Ollama is a separate official local runtime, not a pip dependency.

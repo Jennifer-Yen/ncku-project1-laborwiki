@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>勞動有據 · 台灣勞動權益 LLM Wiki</title>
+  <link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body>
+<div class="layout">
+ <aside class="sidebar">
+  <a class="brand" href="/"><span class="brand-mark">據</span><span>勞動有據<small>TAIWAN LABOR WIKI</small></span></a>
+  <div class="side-label">工作台</div>
+  <nav aria-label="主要導覽">
+   <button class="nav active" data-view="check"><span>01</span>職場對話查證</button>
+   <button class="nav" data-view="wiki"><span>02</span>勞動權益懶人包</button>
+  </nav>
+  <div class="side-note"><span class="eyebrow">這個工具關心的是</span><p>一句職場說法，<br>究竟有哪些依據？</p><small>先看規則，再看條件。<br>保留法院見解的差異。</small></div>
+  <div class="side-bottom"><span class="local-dot"></span> 本機執行 · 對話不送往雲端<small>台灣勞動權益查證</small></div>
+ </aside>
+ <div class="workspace">
+  <header class="topbar"><span>台灣勞動權益查證</span><div class="status"><span id="status-dot" class="dot pending"></span><span id="status-text">正在確認服務狀態</span><button id="refresh-status" class="text-button">重新連線</button></div></header>
+  <main>
+   <div id="completion-notice" class="completion-notice" role="status" hidden><span id="completion-message"></span><button id="show-result" type="button">查看查證結果</button></div>
+   <section id="view-check" class="view">
+    <div class="intro"><p class="eyebrow">從你聽到的那句話開始</p><h1>職場說法，<span>讓依據說話。</span></h1><p class="lead">貼上主管或公司說的話，幫你查有沒有依據。對照法規與案例，<br class="wide">把能確認的、需要補問的，分清楚。</p></div>
+    <div class="work-grid">
+     <div class="conversation">
+      <form id="check-form" class="input-panel">
+       <div class="panel-title"><h2>你想問什麼？</h2><span id="char-count">0 / 5000</span></div>
+       <label class="sr-only" for="conversation">輸入職場對話與背景</label>
+       <textarea id="conversation" maxlength="5000" placeholder="例如：主管說我只是兼職，就沒有特休。這樣說對嗎？我已在同一家公司工作一年。" required></textarea>
+       <div class="examples"><span>試試這些情境</span><button type="button" data-example="part_time">兼職與特休</button><button type="button" data-example="probation">試用期解僱</button><button type="button" data-example="hours">加班換補休</button></div>
+       <p class="input-hint">目前可查：兼職／工讀、試用期、工時／加班。可補充工作多久、如何排班，以及對方的原話。</p><div class="form-controls"><label>問題類型（不確定就選全部）<select id="topic"><option value="all">全部主題</option><option value="part_time">工讀／部分工時</option><option value="probation">試用期</option><option value="hours">工時／加班</option></select></label></div>
+       <div class="input-footer"><small>請勿填姓名或公司名稱。<br>本機查證可能需要數分鐘，完成後會顯示答案。</small><button id="submit" type="submit" class="primary">開始查證</button></div>
+      </form>
+      <div id="activity" role="status" aria-live="polite" hidden><span id="activity-label"></span><span id="activity-time" aria-hidden="true"></span></div>
+      <div id="error" class="error" role="alert" hidden></div>
+      <section id="result" class="result-panel" tabindex="-1" aria-label="查證結果"><div class="empty-state"><span class="empty-icon">文</span><h2>結論之前，先把問題說清楚。</h2><p>查證後，你會看到每個說法的判斷、原因與資料出處，<br>以及還需要確認的事實。</p></div></section>
+     </div>
+     <aside class="evidence-panel"><div class="panel-title"><h2>法規與案例來源</h2><span id="source-count">—</span></div><p class="muted">每種來源，有不同的角色。</p><div class="source-legend"><div><b>法規・官方說明</b><span>查核規則與適用條件</span></div><div><b>法院判決</b><span>了解不同案情與法院看法</span></div><div><b>新聞參考</b><span>討論背景，不作法律判定依據</span></div></div><div class="source-tabs" role="group" aria-label="來源類型"><button class="selected" data-source-kind="evidence">法規與說明</button><button data-source-kind="judgment">判決</button><button data-source-kind="news">新聞</button></div><div id="source-list"></div><div class="snapshot">資料整理日期 <b>2026.11.20</b><p>初版收錄經核對的來源摘要，尚非完整法規或判決庫。個案與資料日期會影響適用性。</p></div></aside>
+    </div>
+   </section>
+   <section id="view-wiki" class="view" hidden><div class="intro"><p class="eyebrow">規則、條件與案例互相連結</p><h1>知識有脈絡，<span>每頁有來源。</span></h1><p class="lead">先看常見問題；需要細節時，再展開法規和案例。新聞只供參考。</p></div><details class="word-guide"><summary>看不懂這些用語？</summary><dl><dt>部分工時</dt><dd>常稱「兼職」；實際權益仍要看僱用與排班條件。</dd><dt>終止契約</dt><dd>結束這段僱用關係。</dd><dt>審級</dt><dd>審理案件的法院層級；看判決時，也要留意有沒有後續判決。</dd><dt>行政說明與法院判決</dt><dd>前者是主管機關的說明，後者是法院對特定案件的決定；兩者可能有不同看法。</dd></dl></details><div class="wiki-layout"><div class="wiki-topics"><button class="selected" data-wiki="part_time">工讀／部分工時</button><button data-wiki="probation">試用期</button><button data-wiki="hours">工時／加班</button><p>依主題整理常見問題、法規和案例。可帶入你的情況進一步查證。</p></div><article id="wiki-content" class="wiki-content"></article></div></section>
+  </main>
+  <footer>勞動有據 · 台灣勞動權益查證 <span>提供來源查證與條件整理，不取代個案法律判斷。</span></footer>
+ </div>
+</div>
+</body></html>

@@ -1,0 +1,423 @@
+{
+  "material_passport": {
+    "type": "code_experiment",
+    "source": "local synthetic cases + frozen source summaries",
+    "status": "COMPLETED",
+    "ai_assisted": true
+  },
+  "id": "run-20261123-v2",
+  "started": "2026-11-23T07:09:44.129526+00:00",
+  "model": "qwen3:8b",
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "quantization": "Q4_K_M",
+  "backend": "ollama",
+  "ollama_version": {
+    "version": "0.40.16"
+  },
+  "hashes": {
+    "data\\project1b_test.json": "cd3cedeee8ffe889ae1fb50a3d57ca6b2a2600f17023a97ded63faede9306d9f",
+    "data\\sources.json": "c0f23937235fdad35e6f98866f08aca947b9995f4edca989b2e78dc0b362391f",
+    "wiki\\hours.md": "f64b0ae4e270e8940b8644855f0e2e30b27ab46e66b59318b1770bdca0518619",
+    "wiki\\index.md": "5a91e6d0370c71d00cc648c0c8774548800981bbb8487b678f9db357cc16ac3c",
+    "wiki\\part_time.md": "3421e5799f1a44c2c9d2bdd4594194daea6e5af2e51e32634aba1724bc1828a5",
+    "wiki\\probation.md": "1f7e210f4bc7b1d513a79cd384a89b4b547e01f801f1fab4299d593279350746",
+    "laborwiki\\pipeline.py": "efe524f07b410b85a33c6f10e6a62b8394432951006108f9df12353cd180564b",
+    "laborwiki\\model.py": "9f5b24ce4d494067ccf3801cf32265c0a56c070e7fb632711b5f90d27eace043",
+    "laborwiki\\engine.py": "61401471d5d3320c1fa685d7f059622b14f3ef871567e6db23d7f891d60de08b",
+    "scripts\\run_project1b.py": "a6116bf697b9c2f510c245d08a60310e5bd062d290671f088dba1a7a39e31c1a"
+  },
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 1200,
+  "think": false,
+  "model_call_timeout_seconds": 240,
+  "run_timeout_seconds": 10800,
+  "schedule": [
+    {
+      "case_id": "TPT09",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPT09",
+      "variant": "B"
+    },
+    {
+      "case_id": "TPT09",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPR04",
+      "variant": "B"
+    },
+    {
+      "case_id": "TPR04",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPR04",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPR05",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPR05",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPR05",
+      "variant": "B"
+    },
+    {
+      "case_id": "TPT10",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPT10",
+      "variant": "B"
+    },
+    {
+      "case_id": "TPT10",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPR07",
+      "variant": "B"
+    },
+    {
+      "case_id": "TPR07",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPR07",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPT08",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPT08",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPT08",
+      "variant": "B"
+    },
+    {
+      "case_id": "TOT07",
+      "variant": "A"
+    },
+    {
+      "case_id": "TOT07",
+      "variant": "B"
+    },
+    {
+      "case_id": "TOT07",
+      "variant": "C"
+    },
+    {
+      "case_id": "TOT09",
+      "variant": "B"
+    },
+    {
+      "case_id": "TOT09",
+      "variant": "C"
+    },
+    {
+      "case_id": "TOT09",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPR10",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPR10",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPR10",
+      "variant": "B"
+    },
+    {
+      "case_id": "TOT02",
+      "variant": "A"
+    },
+    {
+      "case_id": "TOT02",
+      "variant": "B"
+    },
+    {
+      "case_id": "TOT02",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPT02",
+      "variant": "B"
+    },
+    {
+      "case_id": "TPT02",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPT02",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPR02",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPR02",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPR02",
+      "variant": "B"
+    },
+    {
+      "case_id": "TPT05",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPT05",
+      "variant": "B"
+    },
+    {
+      "case_id": "TPT05",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPR01",
+      "variant": "B"
+    },
+    {
+      "case_id": "TPR01",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPR01",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPT07",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPT07",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPT07",
+      "variant": "B"
+    },
+    {
+      "case_id": "TPT04",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPT04",
+      "variant": "B"
+    },
+    {
+      "case_id": "TPT04",
+      "variant": "C"
+    },
+    {
+      "case_id": "TOT03",
+      "variant": "B"
+    },
+    {
+      "case_id": "TOT03",
+      "variant": "C"
+    },
+    {
+      "case_id": "TOT03",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPT01",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPT01",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPT01",
+      "variant": "B"
+    },
+    {
+      "case_id": "TOT10",
+      "variant": "A"
+    },
+    {
+      "case_id": "TOT10",
+      "variant": "B"
+    },
+    {
+      "case_id": "TOT10",
+      "variant": "C"
+    },
+    {
+      "case_id": "TOT08",
+      "variant": "B"
+    },
+    {
+      "case_id": "TOT08",
+      "variant": "C"
+    },
+    {
+      "case_id": "TOT08",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPR03",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPR03",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPR03",
+      "variant": "B"
+    },
+    {
+      "case_id": "TOT04",
+      "variant": "A"
+    },
+    {
+      "case_id": "TOT04",
+      "variant": "B"
+    },
+    {
+      "case_id": "TOT04",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPT03",
+      "variant": "B"
+    },
+    {
+      "case_id": "TPT03",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPT03",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPR08",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPR08",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPR08",
+      "variant": "B"
+    },
+    {
+      "case_id": "TOT06",
+      "variant": "A"
+    },
+    {
+      "case_id": "TOT06",
+      "variant": "B"
+    },
+    {
+      "case_id": "TOT06",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPT06",
+      "variant": "B"
+    },
+    {
+      "case_id": "TPT06",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPT06",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPR06",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPR06",
+      "variant": "A"
+    },
+    {
+      "case_id": "TPR06",
+      "variant": "B"
+    },
+    {
+      "case_id": "TOT01",
+      "variant": "A"
+    },
+    {
+      "case_id": "TOT01",
+      "variant": "B"
+    },
+    {
+      "case_id": "TOT01",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPR09",
+      "variant": "B"
+    },
+    {
+      "case_id": "TPR09",
+      "variant": "C"
+    },
+    {
+      "case_id": "TPR09",
+      "variant": "A"
+    },
+    {
+      "case_id": "TOT05",
+      "variant": "C"
+    },
+    {
+      "case_id": "TOT05",
+      "variant": "A"
+    },
+    {
+      "case_id": "TOT05",
+      "variant": "B"
+    }
+  ],
+  "common_prefix": "請只判斷以下唯一核心主張；若必要事實缺少就判資訊不足。\n",
+  "primary_metric": "exact verdict correct / all scheduled cases per variant; errors remain denominator",
+  "case_design": "30 new inputs, 10/topic and 10/label overall, intentionally overlapping frozen knowledge rules; not independent unseen rules or real cases",
+  "annotation": "AI-assisted source-grounded references fixed before inference, no independent lawyer annotation",
+  "secondary_metrics": [
+    "macro F1 including errors as false negatives",
+    "insufficient recall",
+    "confident answers on insufficient cases",
+    "completion",
+    "latency including failures",
+    "retrieved/cited reference-ID coverage (not semantic support)"
+  ],
+  "primary_contrast": "C minus B; A descriptive context only; no selecting favorable pairwise test",
+  "inference": "descriptive within-set comparison; no population p-value or IID confidence interval for curated overlapping-rule cases",
+  "retry_policy": "production bounded within-stage retry only; no whole-answer rerun; first attempt retained",
+  "scoring": "exactly one valid core claim required; returned claim wording and full results retained for inspection; verdict match alone does not establish explanation correctness",
+  "variants": {
+    "A": "same model without retrieved context",
+    "B": "same model with ordinary RAG, same frozen corpus",
+    "C": "claim decomposition + RAG + independent review, may retrieve a different subset from same corpus"
+  },
+  "controls": "same user input/prefix, model, settings, snapshot, no topic filter for all variants; cyclic ABC/BCA/CAB; one sequential worker; no tuning after run starts",
+  "finished": "2026-11-23T08:23:04.103473+00:00",
+  "wall_seconds": 4399.95,
+  "hashes_unchanged": true
+}

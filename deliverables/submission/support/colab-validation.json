@@ -1,0 +1,47 @@
+{
+  "checked_date_taipei": "2026-11-24",
+  "method": "使用Colab網頁介面上傳並執行Notebook；不將本機語法檢查稱為Colab實跑。",
+  "project_1a": {
+    "status": "已完成來源載入、檢索、官方Ollama與8B模型下載、完整C查證及筆記本內表單顯示",
+    "runtime": "Google Colab Python 3 CPU，一般執行階段，約12.67 GB RAM；未購買額度、未切換GPU、未使用付費模型API",
+    "model": "qwen3:8b",
+    "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "query": "核心主張：在適用勞基法的一般平日加班情況，雇主可以不經勞工同意，強迫只能換補休。只核對這個一般規則。",
+    "observed_claim": "雇主可以不經勞工同意，強迫只能換補休",
+    "observed_verdict": "與來源不符",
+    "observed_source": "https://www.mol.gov.tw/1607/28162/28166/28180/81521/81707/",
+    "elapsed_seconds": 859.43,
+    "interaction_check": "表單可顯示、填入／清空輸入並按開始查證；空白輸入回報請輸入1至5000字，沒有以預填答案替代。正向模型查詢在上方正式示範程式格完成；沒有宣稱另外透過表單再做一輪正向推論。測試後已恢復示範文字與乾淨表單。",
+    "fixes": [
+      "乾淨Colab環境缺少zstd，補上官方Ubuntu套件來源的解壓縮工具安裝，並保存Ollama安裝錯誤記錄。",
+      "首次自然對話以原本240秒等待上限遭逾時；Colab互動展示調整為900秒單次模型呼叫等待，不修改凍結的1B程式或正式實驗設定。",
+      "預設示範採明確單一核心主張，加入各階段白話進度提示。",
+      "交付前修正互動表單全部主題的參數，由None改為all，避免實際檢索被錯誤篩空。另以本機介面替身及真實檢索器驗證all、part_time、probation、hours四項皆能取回來源；這是程式路由檢查，不宣稱另外重跑四輪Colab模型作答。"
+    ],
+    "limits": "859.43秒是一次免費CPU展示，未納入1B正式分數，也不是同硬體速度比較。免費資源與模型下載可用性不能保證。"
+  },
+  "project_1b": {
+    "status": "Colab已執行全部預設分析，90次作答及凍結資料雜湊校驗通過；統計與封存摘要一致",
+    "counts": {
+      "cases": 30,
+      "archived_answers": 90,
+      "A_correct": 21,
+      "B_correct": 27,
+      "C_correct": 28
+    },
+    "observed_macro_f1_rounded": {
+      "A": 0.743,
+      "B": 0.902,
+      "C": 0.933
+    },
+    "observed_median_seconds_rounded": {
+      "A": 19.8,
+      "B": 45.3,
+      "C": 80.8
+    },
+    "models_rerun": false,
+    "limits": "這是重算原始本機實驗，不是再次在Colab執行90次模型作答。交付版本另補上安裝相依處理、延長互動等待及中文主題輸出；預設統計邏輯與原始資料一致，已再於本機執行全部8個分析程式格確認。"
+  },
+  "delivery_notebooks": "交付.ipynb為可由上而下重跑的乾淨版本，未將介面抄錄的文字偽裝成完整Jupyter執行輸出。實際觀察與畫面證據保存於本檔及相鄰JPG。",
+  "notebook_role_update_2026_12_02": "原1A互動版改名Project1A_Colab_簡單互動應用.ipynb；2026-11-24的Colab觀察適用該互動版與共用核心。新增完整建置版Project1A_Colab.ipynb另有本機建置驗證，不宣稱整份已重新於Colab實跑。"
+}

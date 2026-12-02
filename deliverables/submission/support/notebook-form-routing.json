@@ -1,0 +1,47 @@
+{
+  "method": "Local widget interface stub; real KnowledgeBase retrieval, no model calls or simulated model outputs",
+  "passed": true,
+  "checks": [
+    {
+      "topic": "all",
+      "source_ids": [
+        "MOL-REST",
+        "LAW-32-1",
+        "MOL-OT",
+        "MOL-LEAVE",
+        "MOL-PROB",
+        "JUD-PROB-195"
+      ]
+    },
+    {
+      "topic": "part_time",
+      "source_ids": [
+        "MOL-REST",
+        "MOL-LEAVE",
+        "LAW-38",
+        "LAW-24",
+        "LAW-01"
+      ]
+    },
+    {
+      "topic": "probation",
+      "source_ids": [
+        "MOL-PROB",
+        "JUD-PROB-195",
+        "JUD-PROB-161",
+        "LAW-01"
+      ]
+    },
+    {
+      "topic": "hours",
+      "source_ids": [
+        "MOL-REST",
+        "LAW-32-1",
+        "MOL-OT",
+        "LAW-30",
+        "LAW-24",
+        "LAW-01"
+      ]
+    }
+  ]
+}

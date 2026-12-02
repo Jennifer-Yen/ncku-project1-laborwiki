@@ -1,0 +1,9 @@
+{
+  "kind": "post-hoc first-claim label sensitivity; not primary metric",
+  "denominator": 30,
+  "correct": {
+    "A": 24,
+    "B": 27,
+    "C": 28
+  }
+}
